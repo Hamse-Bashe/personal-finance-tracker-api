@@ -70,7 +70,7 @@ router.post('/login', login)
  *       200:
  *         description: Current user info
  */
-router.get('/profile', protect, (req,res)=>{
+router.get('/me', protect, (req,res)=>{
     res.json(req.user)
 })
 

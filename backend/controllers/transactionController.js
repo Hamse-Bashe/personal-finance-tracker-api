@@ -11,7 +11,7 @@ export const createTransaction = async (req,res,next)=>{
 
 export const getTransactions = async (req,res,next)=>{
     try {
-        const tasks = await Transaction.find({createdBy: req.user._id})
+        const tasks = await Transaction.find().sort({createdAt: -1})
         res.json(tasks)
     } catch (error) {
         next(error)

@@ -20,7 +20,7 @@ const router = express.Router();
  *       200:
  *         description: A list of transactions
  */
-router.get("/", protect, getTransactions);
+router.get("/", getTransactions);
 /**
  * @swagger
  * /transaction:
