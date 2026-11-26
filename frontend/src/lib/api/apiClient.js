@@ -1,7 +1,7 @@
 import axios from "axios";
 import useAuthStore from "../store/authStore";
 
-const API_URI = "http://localhost:5000/api";
+const API_URI = "https://personal-finance-tracker-api-zcu5.onrender.com/api";
 
 const api = axios.create({
   baseURL: API_URI,
